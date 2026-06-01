@@ -1,0 +1,67 @@
+.hr-navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  height: 60px;
+  background: var(--bhel-blue);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+}
+
+.hr-navbar .navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+}
+
+.hr-navbar .logo-bhel { color: white; font-size: 18px; font-weight: 800; letter-spacing: 2px; }
+.hr-navbar .logo-sep  { color: var(--bhel-red); font-size: 16px; }
+.hr-navbar .logo-sub  { color: rgba(255,255,255,0.7); font-size: 13px; }
+
+.hr-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.hr-tab {
+  color: rgba(255,255,255,0.65);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.hr-tab:hover { color: white; background: rgba(255,255,255,0.1); }
+.hr-tab.active { color: white; background: rgba(255,255,255,0.18); }
+
+.hr-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.hr-name {
+  color: rgba(255,255,255,0.8);
+  font-size: 13px;
+}
+
+.logout-btn {
+  background: rgba(255,255,255,0.12);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-family: var(--font-body);
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  background: rgba(255,255,255,0.22);
+}

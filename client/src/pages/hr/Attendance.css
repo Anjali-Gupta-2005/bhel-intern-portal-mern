@@ -1,0 +1,150 @@
+.att-date {
+  font-size: 14px;
+  color: var(--text-light);
+  margin-top: 4px;
+}
+
+.att-header-btns { display: flex; gap: 12px; }
+
+.mark-all-btn {
+  background: #0D7A4E;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  transition: background 0.2s;
+}
+
+.mark-all-btn:hover { background: #095c3a; }
+
+.export-btn {
+  background: white;
+  color: var(--bhel-blue);
+  border: 1.5px solid var(--bhel-blue);
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  transition: all 0.2s;
+}
+
+.export-btn:hover { background: var(--bhel-light); }
+
+/* SUMMARY */
+.att-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.att-sum-card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+}
+
+.att-sum-card.green { border-left: 4px solid #0D7A4E; }
+.att-sum-card.red   { border-left: 4px solid #C0392B; }
+.att-sum-card.gray  { border-left: 4px solid #8A91A8; }
+.att-sum-card.blue  { border-left: 4px solid var(--bhel-blue); }
+
+.att-sum-num {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--text-dark);
+  line-height: 1;
+}
+
+.att-sum-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--text-light);
+}
+
+/* MINI BAR */
+.mini-att-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mini-att-bar {
+  width: 80px;
+  height: 6px;
+  background: var(--bhel-light);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.mini-att-fill {
+  height: 100%;
+  background: var(--bhel-blue);
+  border-radius: 3px;
+}
+
+.mini-att-pct {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+/* STATUS PILLS */
+.status-pill {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.status-pill.present  { background: #D4EDDA; color: #0D7A4E; }
+.status-pill.absent   { background: #FDECEA; color: #C0392B; }
+.status-pill.unmarked { background: #F0F2F8; color: var(--text-light); }
+
+/* MARK BUTTONS */
+.mark-btns { display: flex; gap: 6px; }
+
+.mark-p, .mark-a {
+  width: 32px; height: 32px;
+  border-radius: 6px;
+  border: 1.5px solid;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.15s;
+}
+
+.mark-p {
+  border-color: #A8D8BC;
+  color: #0D7A4E;
+  background: white;
+}
+
+.mark-p:hover, .mark-p.active {
+  background: #0D7A4E;
+  color: white;
+  border-color: #0D7A4E;
+}
+
+.mark-a {
+  border-color: #F5B7B1;
+  color: #C0392B;
+  background: white;
+}
+
+.mark-a:hover, .mark-a.active {
+  background: #C0392B;
+  color: white;
+  border-color: #C0392B;
+}

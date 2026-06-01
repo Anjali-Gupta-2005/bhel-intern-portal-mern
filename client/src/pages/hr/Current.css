@@ -1,0 +1,52 @@
+.badge-active {
+  background: #E8F5EE;
+  color: #0D7A4E;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid #A8D8BC;
+}
+
+.table-wrap { overflow-x: auto; }
+
+.intern-name-link {
+  font-weight: 600;
+  color: var(--bhel-blue);
+  text-decoration: none;
+}
+
+.intern-name-link:hover { text-decoration: underline; }
+
+.not-assigned { color: var(--text-light); font-size: 13px; }
+
+.score-badge {
+  background: var(--bhel-light);
+  color: var(--bhel-blue);
+  font-weight: 700;
+  font-size: 13px;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.view-btn {
+  color: var(--bhel-blue);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.view-btn:hover { text-decoration: underline; }
+
+.complete-btn {
+  background: #FFF3E0;
+  color: #C45C00;
+  border: 1px solid #FFD599;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  transition: all 0.15s;
+}
+
+.complete-btn:hover { background: #C45C00; color: white; }

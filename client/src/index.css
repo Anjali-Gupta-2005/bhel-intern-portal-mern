@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bhel-blue:    #003087;
+  --bhel-red:     #E8001D;
+  --bhel-light:   #EEF3FB;
+  --text-dark:    #0A0F1E;
+  --text-mid:     #4A5268;
+  --text-light:   #8A91A8;
+  --white:        #FFFFFF;
+  --border:       #DDE3F0;
+  --success:      #0D7A4E;
+  --font-display: 'Syne', sans-serif;
+  --font-body:    'DM Sans', sans-serif;
+  --shadow-sm:    0 2px 8px rgba(0,48,135,0.08);
+  --shadow-md:    0 8px 32px rgba(0,48,135,0.12);
+  --radius:       12px;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+h1,h2,h3,h4 { font-family: var(--font-display); line-height: 1.2; }
+
+a { text-decoration: none; color: inherit; }
+
+button { cursor: pointer; font-family: var(--font-body); }
